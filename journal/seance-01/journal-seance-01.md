@@ -5,10 +5,10 @@
 | **Numéro ETU** | ETU003113 |
 | **Nom et prénom** | Harinambinina Ranto Luciano |
 | **Date** | 22-12-2026 |
-| **Durée réelle** | |
+| **Durée réelle** | 3h|
 | **Dépôt public** | https://github.com/Ranto-luciano/m1-pret-materiel |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
-| **Dernier commit** | |
+| **Dernier commit** | sceance 1 : terminé|
 
 ---
 
@@ -183,4 +183,4 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 - [X] Journal placé dans `journal/seance-01/` du dépôt public
 - [X] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`
 - [X] Sources placées dans `seance-01/`, commits poussés
-- [ ] Tag `seance-01` créé et poussé
+- [X] Tag `seance-01` créé et poussé
